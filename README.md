@@ -7,7 +7,6 @@
 - `flexbox.css`
 - `grid.html`
 - `grid.css`
-- `avatar.jpg`
 
 ## Output Screenshots
 ![Profile Dashboard](./screenshots/dashboard.png)
